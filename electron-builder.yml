@@ -1,0 +1,41 @@
+appId: app.aimmed.clinic.flow
+productName: AIMMED Clinic Flow
+directories:
+  output: dist-electron
+  buildResources: electron/build
+files:
+  - electron/**/*
+  - dist/**/*
+  - "!electron/build/**/*"
+  - "!node_modules/**/*"
+  - "!src/**/*"
+  - "!public/**/*"
+mac:
+  category: public.app-category.medical
+  icon: electron/build/icon.icns
+  target:
+    - target: dmg
+      arch:
+        - x64
+        - arm64
+win:
+  target: 
+    - target: nsis
+      arch:
+        - x64
+        - ia32
+  icon: electron/build/icon.ico
+linux:
+  target: AppImage
+  icon: electron/build/icon.png
+  category: Office
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  artifactName: "${productName}-Setup-${version}.${ext}"
+dmg:
+  artifactName: "${productName}-${version}.${ext}"
+appImage:
+  artifactName: "${productName}-${version}.${ext}"
+publish:
+  provider: generic

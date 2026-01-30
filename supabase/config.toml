@@ -1,0 +1,7 @@
+project_id = "byrkiflcagddyvqouqhl"
+
+[functions.check-appointment-reminders]
+verify_jwt = false
+
+[functions.send-whatsapp-reminder]
+verify_jwt = false

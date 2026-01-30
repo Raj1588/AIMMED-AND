@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">aimmed-clinic-flow</string>
+    <string name="title_activity_main">aimmed-clinic-flow</string>
+    <string name="package_name">app.lovable.df3c829a50cf4c72a840e6536daffa8a</string>
+    <string name="custom_url_scheme">app.lovable.df3c829a50cf4c72a840e6536daffa8a</string>
+</resources>
